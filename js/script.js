@@ -128,6 +128,7 @@ async function atualizarFigure(id) {
 
 // Deletar figure (DELETE)
 async function deletarFigure(id) {
+    console.log("  ", id)
     try {
         const resposta = await fetch(API_URL + '/deletar/' + id, {
             method: "DELETE"
@@ -208,6 +209,9 @@ function criarCard(figure) {
     btnExcluir.type = "button" 
     btnExcluir.classList.add("btn-excluir") 
     btnExcluir.textContent = "Excluir" 
+
+    const idProduto = figure.id
+    
     btnExcluir.addEventListener("click", () => deletarFigure(figure.id)) 
 
     acoesCard.append(btnEditar, btnExcluir) 

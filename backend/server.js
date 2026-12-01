@@ -20,7 +20,7 @@ db.connect((erro) =>{
 
 //listar todos os Figures
 const monstrarFigures  = (req, res) => {
-    const sql = "SELECT nome, categoria, descricao, marca, quantidade, imagem_url AS imagem, preco FROM produtos"
+    const sql = "SELECT  id, nome, categoria, descricao, marca, quantidade, imagem_url AS imagem, preco FROM produtos"
     db.query(sql,(erro, resultados)=> {
          if(erro){
             return res.status(500).send("Erro ao consulta DB")
