@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(248, 248, 248); 
+    color: #0D031A;
+}
+
+header {
+    background: linear-gradient(180deg, rgba(42, 14, 79, 0.9) 0%, rgba(13, 3, 26, 0.95) 100%);
+    padding: 35px 8%;
+    border-bottom: 3px solid #B043FF;
+    box-shadow: 0 4px 25px rgba(176, 67, 255, 0.35);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.logo-img {
+    max-width: 110px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #B043FF;
+    box-shadow: 0 0 20px rgba(176, 67, 255, 0.7);
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.08) rotate(3deg);
+}
+
+header h1 {
+    font-size: 25px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-top: 8px;
+}
+
+header p {
+    color: #D4A5FF;
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(107, 20, 179, 0.2);
+}
+
+.titulo-secao h2 {
+    font-size: 25px;
+    color: #0D031A;
+}
+
+.titulo-secao p {
+    color: #2A0E4F;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #6B14B3 0%, #9D2EE8 100%);
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(107, 20, 179, 0.3);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #861EE0 0%, #B043FF 100%);
+    box-shadow: 0 6px 20px rgba(176, 67, 255, 0.5);
+}
+
+.listar-discos {
+    display: grid;
+    gap: 25px;
+}
+
+#mensagemVazia {
+    color: #70675f;
+    text-align: center;
+    padding: 20px;
+}
+
+.card-disco {
+    background: #000000;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #6B14B3;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card-disco:hover {
+    border-color: #B043FF;
+}
+
+.capa {
+    height: 190px;
+    background: #0D031A;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info-disco {
+    padding: 20px;
+}
+
+.info-disco h3 {
+    font-size: 15px;
+    color: #70675f;
+}
+
+.preco {
+    display: block;
+    color: #6B14B3;
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+dialog {
+    width: min(90%, 420px);
+    margin: auto;
+    padding: 28px;
+    border: none;
+    border-radius: 16px;
+    background: #FFFFFF;
+    color: #0D031A;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+dialog h2 {
+    margin-bottom: 20px;
+    color: #2A0E4F;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: 600;
+    font-size: 10px;
+    color: #0D031A;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #6B14B3;
+    background: #FFFFFF;
+    color: #0D031A;
+    border-radius: 8px;
+}
+
+form input:focus {
+    border-color: #B043FF;
+    outline: none;
+    box-shadow: 0 0 10px rgba(176, 67, 255, 0.3);
+}
+
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+button.cancelar {
+    background: #00bcd4;
+    box-shadow: none;
+}
+
+button.cancelar:hover {
+    background: #00838f;
+}
+
+button.btn-editar {
+    background: #00bcd4;
+    padding: 8px 14px;
+    font-size: 15px;
+    box-shadow: none;
+}
+
+button.btn-excluir {
+    background: #102b8b;
+    border: none;
+    color: #FFFFFF;
+    padding: 8px 14px;
+    font-size: 15px;
+    box-shadow: none;
+}
+
+button.btn-excluir:hover {
+    background: #0d1e63;
+}

@@ -1,11 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cosmogeek</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
+    <header>
+        <h1>Cosmogeek 🛸</h1>
+        <p>A loja de Actions Figures!</p>
+        <div class="logo-containe">
+        <img src="../img/Logo-Cosmogeek.jpeg" alt="Cosmogeek Logo" class="logo-img">
+    </div>
+    </header>
     
+    <main class="container">
+        <div class="titulo-secao">
+            <div>
+                <h2>Nosso Catálogo</h2>
+                <p>Conheça as Figures disponíveis</p>
+            </div>
+            <button id="btnCadastrar" type="button">+ Cadastrar Figure</button>
+        </div>
+        
+        <section id="listarFigures" class="listar-figures">
+            <p id="mensagemVazia">Nenhuma figure cadastrada</p>
+        </section>
+    </main>
+    
+    <dialog id="modalCadastro">
+        <h2>Nova Action Figure</h2>
+        <form id="formfigure" class="formulario">
+            <label for="nome">Nome da Figure</label>
+            <input type="text" id="nome" required>
+            
+            <label for="categoria">Categoria</label>
+            <select id="categoria" required>
+                <option value="" disabled selected>Selecione a categoria</option>
+                <option value="Estátua Colecionável">Colecionável</option>
+                <option value="Action Figure Única">Action Figure Única</option>
+                <option value="Action Figure Exclusiva">Action Figure Exclusiva</option>
+            </select>
+
+            <label for="descricao">Descrição</label>
+            <input type="text" id="descricao" required>
+
+            <label for="marca">Marca</label>
+            <input type="text" id="marca" required>
+            
+            <label for="preco">Preço (R$)</label>
+            <input type="number" id="preco" min="0.01" step="0.01" required>
+
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" min="0" required>
+
+            </select>
+
+            <label for="preco">Preço (R$)</label>
+            <input type="number" id="preco" min="0.01" step="0.01" required>
+            
+            <label for="imagem">URL da Imagem do Jogo</label>
+            <input type="url" id="imagem" placeholder="https://site.com" required>
+            
+            <div class="acoes">
+                <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
+                <button type="submit">Salvar Figure</button>
+            </div>
+        </form>
+    </dialog>
+    
+    <script src="script.js"></script>
 </body>
+
 </html>
