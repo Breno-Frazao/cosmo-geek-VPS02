@@ -93,7 +93,7 @@ const porta = 3000
 app.use("/listar", monstrarFigures)
 app.post("/cadastrar", novaFigure)
 app.put("/atualizar/:id", atualizarFigure)
-app.delete("/excluir/:id",deletarFigures)
+app.delete("/deletar/:id",deletarFigures)
 
 app.listen(porta,()=>{
     console.log(`Servidor rodando! porta${porta}`)

@@ -148,25 +148,34 @@ async function deletarFigure(id) {
 function criarCard(figure) {
     mensagemVazia.hidden = true 
     const card = document.createElement("article") 
-    card.classList.add("card-jogo") 
+    card.classList.add("card-figure") 
 
     const capa = document.createElement("div") 
     capa.classList.add("capa") 
 
     const imagemCapa = document.createElement("img") 
  
-    imagemCapa.src = figure.imagem_url
+    imagemCapa.src = figure.imagem_url || figure.imagem
     imagemCapa.alt = figure.nome 
     capa.appendChild(imagemCapa) 
 
     const info = document.createElement("div") 
-    info.classList.add("info-jogo") 
+    info.classList.add("info-figures") 
 
-    const titulo = document.createElement("h3") 
-    titulo.textContent = figure.nome 
+    const nome = document.createElement("h3") 
+    nome.textContent = figure.nome 
 
-    const pPlataforma = document.createElement("p") 
-    pPlataforma.textContent = "Plataforma: " + figure.categoria 
+    const pCategoria = document.createElement("p") 
+    pCategoria.textContent = "Categoria: " + figure.categoria 
+
+    const pDescricao = document.createElement("p") 
+    pDescricao.textContent = "Descrição: " + figure.descricao 
+
+    const pMarca = document.createElement("p") 
+    pMarca.textContent = "Marca: " + figure.marca 
+
+    const pQuantidade = document.createElement("p") 
+    pQuantidade.textContent = "Quantidade: " + figure.quantidade 
 
     const valor = document.createElement("strong") 
     valor.classList.add("preco") 
@@ -202,9 +211,9 @@ function criarCard(figure) {
     btnExcluir.addEventListener("click", () => deletarFigure(figure.id)) 
 
     acoesCard.append(btnEditar, btnExcluir) 
-    info.append(nome, categoria, descricao, marca, quantidade, valor) 
+    info.append(nome, pCategoria, pDescricao, pMarca, pQuantidade, valor) 
     card.append(capa, info, acoesCard) 
-    listarJogos.appendChild(card) 
+    listarFigures.appendChild(card) 
 }
 
 carregarFigures() 
