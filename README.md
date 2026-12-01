@@ -61,15 +61,18 @@ Criação de Protótipo completo da Loja Cosmogeek de Actions Figures. O sistema
 ![paginain](./documentacao/Paginainicial.png)
 
  - Listar
+ 
  ![listar](./documentacao/Wireframe-listar.png)
 
   - Cadastrar
+
 ![cadastrar](./documentacao/Wireframes-Cadastrar.png)
 
 - Atualizar 
+
 ![atualizar](./documentacao/Wireframe-editar.png)
 
  - Deletar
+
  ![deletar](./documentacao/Wireframe-Excluir.png)
 
- 
